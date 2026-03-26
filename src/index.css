@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-sporting-green: #00805D;
+  --color-sporting-dark: #121212;
+  --color-sporting-gray: #1C1C1C;
+  --color-sporting-accent: #00FF7F;
+
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+body {
+  @apply bg-sporting-dark text-white font-sans antialiased;
+}
+
+.glass-card {
+  @apply bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl;
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-sporting-green to-sporting-accent;
+}
+
+.btn-primary {
+  @apply bg-sporting-green hover:bg-sporting-accent text-white font-bold py-4 px-8 rounded-full transition-all duration-300 transform hover:scale-105 active:scale-95 shadow-lg shadow-sporting-green/20 cursor-pointer;
+}
